@@ -1,0 +1,47 @@
+body {
+    background-color: #333050;
+    place-items: center;
+    font-family: Saira Stencil;
+}
+
+h1 {
+    color: rgb(250, 246, 246);
+    text-align: center;
+    font-size: 50px;
+}
+
+.middlePart {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    gap: 80px;
+}
+
+.player1 {
+    margin: 20px 20px;
+    place-items: center;
+}
+
+.player2 {
+    margin: 20px 20px;
+    place-items: center;
+}
+
+img {
+    width: 100px;
+    height: 100px;
+}
+
+button {
+    background-color: #333050;
+    color: rgb(250, 246, 246);
+    font-size: 20px;
+    border: 1px dotted;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-family: Saira Stencil;
+    border-radius: 10px;
+}
+
